@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\3DS\\PROF ARCI\\PRACTICA 9\\EJERCICIOS\\EJERCICIO5_3196324\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A0A433-DBFA-0D89-22D0-9B217718F884}|EJERCICIO5_3196324\\EJERCICIO5_3196324.csproj|d:\\3ds\\prof arci\\practica 9\\ejercicios\\ejercicio5_3196324\\ejercicio5_3196324\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7A0A433-DBFA-0D89-22D0-9B217718F884}|EJERCICIO5_3196324\\EJERCICIO5_3196324.csproj|solutionrelative:ejercicio5_3196324\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7A0A433-DBFA-0D89-22D0-9B217718F884}|EJERCICIO5_3196324\\EJERCICIO5_3196324.csproj|d:\\3ds\\prof arci\\practica 9\\ejercicios\\ejercicio5_3196324\\ejercicio5_3196324\\ejemplocontroller.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F7A0A433-DBFA-0D89-22D0-9B217718F884}|EJERCICIO5_3196324\\EJERCICIO5_3196324.csproj|solutionrelative:ejercicio5_3196324\\ejemplocontroller.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "D:\\3DS\\PROF ARCI\\PRACTICA 9\\EJERCICIOS\\EJERCICIO5_3196324\\EJERCICIO5_3196324\\App.xaml.cs",
+              "RelativeDocumentMoniker": "EJERCICIO5_3196324\\App.xaml.cs",
+              "ToolTip": "D:\\3DS\\PROF ARCI\\PRACTICA 9\\EJERCICIOS\\EJERCICIO5_3196324\\EJERCICIO5_3196324\\App.xaml.cs*",
+              "RelativeToolTip": "EJERCICIO5_3196324\\App.xaml.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-08T17:39:36.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EjemploController.xaml",
+              "DocumentMoniker": "D:\\3DS\\PROF ARCI\\PRACTICA 9\\EJERCICIOS\\EJERCICIO5_3196324\\EJERCICIO5_3196324\\EjemploController.xaml",
+              "RelativeDocumentMoniker": "EJERCICIO5_3196324\\EjemploController.xaml",
+              "ToolTip": "D:\\3DS\\PROF ARCI\\PRACTICA 9\\EJERCICIOS\\EJERCICIO5_3196324\\EJERCICIO5_3196324\\EjemploController.xaml",
+              "RelativeToolTip": "EJERCICIO5_3196324\\EjemploController.xaml",
+              "ViewState": "AgIAADsAAAAAAAAAAAAAAFgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-07-08T15:48:23.729Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
